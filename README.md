@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Fatema 👋
 
-<!--
-**Fatema-Tuj-Johura/Fatema-Tuj-Johura** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring frontend developer from Dhaka, Bangladesh. I'm rebuilding and strengthening my web development skills by practicing and building projects on my own.
 
-Here are some ideas to get you started:
+## 🌱 What I'm doing now
+- Learning JavaScript fundamentals
+- Practicing HTML & CSS
+- Building small projects and sharing them here
+- Learning Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 🎯 Goal
+To become a full-stack web developer, starting with frontend and moving to backend.
+
+## 🛠 Skills
+**Learning & practicing:** HTML · CSS · JavaScript · Git & GitHub
+
+**University coursework experience (refreshing):** PHP · Laravel · React.js · Java .C#
+
+## 📁 Projects
+- [Frontend-Design](https://github.com/Fatema-Tuj-Johura/Frontend-Design): frontend design practice
+- More original projects coming soon
+
+## 📫 Connect with me
+[LinkedIn](https://www.linkedin.com/in/fatema-tuj-johura-3917141b6)
 -->
